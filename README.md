@@ -34,7 +34,7 @@ The goal is to classify posts into **Positive, Negative, or Neutral sentiments**
 ## 🚀 How to Run
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/mindofyaseen/social-sentiment-analysis.git
+   git clone https://github.com/mindofyaseen/social-media-sentiment-analysis/
    cd social-sentiment-analysis
    pip install -r requirements.txt
    jupyter notebook
